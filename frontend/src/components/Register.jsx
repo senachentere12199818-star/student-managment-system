@@ -16,8 +16,8 @@ export default function Register({
   const [loading, setLoading] = useState(false)
 
   useEffect(() => {
-    axios.get('https://student-managment-system-6jaa.onrender.com/api/departments')
-    
+    axios.get('https://student-managment-system-6jaa.onrender.com/api/departments/')
+
       .then(res => {
         const data = Array.isArray(res.data)
           ? res.data

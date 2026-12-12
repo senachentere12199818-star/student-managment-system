@@ -169,3 +169,6 @@ STORAGES = {
         'BACKEND': 'whitenoise.storage.CompressedManifestStaticFilesStorage',
     },
 }
+CORS_ALLOWED_ORIGINS = [
+    "https://student-managment-system-olive.vercel.app",
+]
