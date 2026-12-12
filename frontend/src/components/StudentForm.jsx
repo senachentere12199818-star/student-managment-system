@@ -19,7 +19,7 @@ export default function StudentForm({
   })
 
   useEffect(() => {
-    axios.get('/api/departments/')
+    axios.get('https://student-managment-system-6jaa.onrender.com/api/departments/')
       .then(response => {
         const data = Array.isArray(response.data)
           ? response.data

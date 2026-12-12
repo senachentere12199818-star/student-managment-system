@@ -1,6 +1,6 @@
 import axios from 'axios'
 
-const API_URL = '/api/students/'
+const API_URL = 'https://student-managment-system-6jaa.onrender.com/api/students/'
 
 const getConfig = () => ({
   headers: {

@@ -1,6 +1,6 @@
 import axios from 'axios'
 
-const API_URL = '/api/'
+const API_URL = 'https://student-managment-system-6jaa.onrender.com/api/'
 
 export const registerStudent = async (student) => {
   const response = await axios.post(
