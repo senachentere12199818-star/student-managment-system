@@ -19,7 +19,21 @@ export default function StudentForm({
   })
 
   useEffect(() => {
-    axios.get('https://student-managment-system-6jaa.onrender.com/api/departments/')
+    console.log('API URL:', 'https://student-managment-system-6jaa.onrender.com/api/departments')
+    axios.get('https://student-managment-system-6jaa.onrender.com/api/departments')
+  .then(response => {
+    console.log('Departments:', response.data)
+    const data = Array.isArray(response.data)
+      ? response.data
+      : response.data.results || []
+
+    setDepartments(data)
+  })
+  .catch(error => {
+    console.log('Department error:', error)
+    setError('Could not load departments.')
+  })
+
       .then(response => {
         const data = Array.isArray(response.data)
           ? response.data
