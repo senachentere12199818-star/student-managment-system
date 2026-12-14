@@ -150,6 +150,7 @@ MAILERS = {
     },
 }
 CORS_ALLOWED_ORIGINS = [
+    "https://student-managment-system-olive.vercel.app",
     "http://localhost:5173",
 ]
 
@@ -169,6 +170,3 @@ STORAGES = {
         'BACKEND': 'whitenoise.storage.CompressedManifestStaticFilesStorage',
     },
 }
-CORS_ALLOWED_ORIGINS = [
-    "https://student-managment-system-olive.vercel.app",
-]
